@@ -1,0 +1,10 @@
+apiVersion: 1
+providers:
+  - name: ChurnGuard
+    orgId: 1
+    folder: ChurnGuard
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards
